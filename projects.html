@@ -71,14 +71,96 @@
         <section class="content-section fade-in-up" id="projects">
             <!-- Project Category Filter -->
             <div class="project-filters">
-                <button class="filter-btn active" data-filter="all" data-cursor="FILTER">All Projects (3)</button>
-                <button class="filter-btn" data-filter="fullstack" data-cursor="FILTER">Full-Stack &amp; Web (1)</button>
+                <button class="filter-btn active" data-filter="all" data-cursor="FILTER">All Projects (4)</button>
+                <button class="filter-btn" data-filter="data" data-cursor="FILTER">Data &amp; Analytics (2)</button>
                 <button class="filter-btn" data-filter="ai" data-cursor="FILTER">Python &amp; AI (1)</button>
-                <button class="filter-btn" data-filter="data" data-cursor="FILTER">Data &amp; Analytics (1)</button>
+                <button class="filter-btn" data-filter="fullstack" data-cursor="FILTER">Full-Stack &amp; Web (1)</button>
             </div>
 
             <div class="projects-grid" id="projects-grid">
-                <!-- Project 1: Voice Assistant -->
+                <!-- Project 1: Fuel Consumption Analysis Dashboard -->
+                <div class="project-card spotlight-card card-3d" data-category="data">
+                    <div class="project-card-header">
+                        <span class="project-badge">Power BI &amp; Business Intelligence</span>
+                        <div class="project-icon">📊</div>
+                    </div>
+
+                    <!-- Project Output Visual Preview -->
+                    <div class="project-preview-frame" data-modal="output-dashboard.svg" data-cursor="ZOOM" title="Click to inspect output">
+                        <img src="output-dashboard.svg" alt="Power BI Fuel Consumption Analysis Output Preview" class="project-preview-img">
+                        <div class="preview-overlay">
+                            <span class="preview-badge">🔍 Live Output Preview</span>
+                        </div>
+                    </div>
+
+                    <h3 class="project-title">Fuel Consumption Analysis Dashboard</h3>
+                    <p class="project-desc">
+                        A comprehensive, interactive Power BI dashboard developed to analyze corporate and fleet fuel consumption patterns across Delhi and Mumbai with detailed yearly, monthly, and quarterly breakdowns.
+                    </p>
+                    <ul class="project-bullets">
+                        <li>Built dynamic KPI metric cards and comparative analytics contrasting fuel consumption trends between Delhi and Mumbai.</li>
+                        <li>Formulated custom DAX calculations, dimensional data modeling, and seasonal variance aggregations in Excel &amp; SQL.</li>
+                        <li>Enabled executive decision-making on energy resource allocation and regional supply forecasting.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="tech-tag">Power BI</span>
+                        <span class="tech-tag">DAX Measures</span>
+                        <span class="tech-tag">Data Modeling</span>
+                        <span class="tech-tag">Delhi vs Mumbai</span>
+                        <span class="tech-tag">SQL / Excel</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/sachin1399" target="_blank" rel="noopener noreferrer" class="project-link primary" data-cursor="GITHUB">
+                            <span>View Source</span> ↗
+                        </a>
+                        <button class="project-link secondary inspect-output-btn" data-modal="output-dashboard.svg" data-cursor="ZOOM">
+                            <span>Inspect O/P</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: SQL Pizza Sales Analysis -->
+                <div class="project-card spotlight-card card-3d" data-category="data">
+                    <div class="project-card-header">
+                        <span class="project-badge">MySQL &amp; Business Analytics</span>
+                        <div class="project-icon">🍕</div>
+                    </div>
+
+                    <!-- Project Output Visual Preview -->
+                    <div class="project-preview-frame" data-modal="output-pizza-sql.svg" data-cursor="ZOOM" title="Click to inspect output">
+                        <img src="output-pizza-sql.svg" alt="MySQL Pizza Sales Query Output Preview" class="project-preview-img">
+                        <div class="preview-overlay">
+                            <span class="preview-badge">🔍 Live Output Preview</span>
+                        </div>
+                    </div>
+
+                    <h3 class="project-title">Pizza Sales Analytics &amp; Reporting</h3>
+                    <p class="project-desc">
+                        In-depth SQL data analysis conducted on 49,000+ pizza sales records using MySQL Workbench and Canva dashboards to derive actionable business insights and optimize restaurant inventory.
+                    </p>
+                    <ul class="project-bullets">
+                        <li>Engineered advanced SQL queries with aggregate metrics, window functions, and subqueries to evaluate $817k+ annual revenue.</li>
+                        <li>Identified key operational recommendations: prioritizing Large (L) size pizzas which contributed the highest sales share.</li>
+                        <li>Mapped category revenue across Classic, Supreme, Chicken, and Veggie lines to guide procurement and promotions.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span class="tech-tag">MySQL Workbench</span>
+                        <span class="tech-tag">Advanced SQL</span>
+                        <span class="tech-tag">Data Reporting</span>
+                        <span class="tech-tag">Inventory Insights</span>
+                        <span class="tech-tag">Canva</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/sachin1399" target="_blank" rel="noopener noreferrer" class="project-link primary" data-cursor="GITHUB">
+                            <span>View Source</span> ↗
+                        </a>
+                        <button class="project-link secondary inspect-output-btn" data-modal="output-pizza-sql.svg" data-cursor="ZOOM">
+                            <span>Inspect O/P</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Voice Assistant -->
                 <div class="project-card spotlight-card card-3d" data-category="ai">
                     <div class="project-card-header">
                         <span class="project-badge">Python / AI Engine</span>
@@ -89,7 +171,7 @@
                     <div class="project-preview-frame" data-modal="output-assistant.svg" data-cursor="ZOOM" title="Click to inspect output">
                         <img src="output-assistant.svg" alt="Voice Assistant Real-time Output Preview" class="project-preview-img">
                         <div class="preview-overlay">
-                            <span class="preview-badge">🔍 Output Preview</span>
+                            <span class="preview-badge">🔍 Live Output Preview</span>
                         </div>
                     </div>
 
@@ -119,7 +201,7 @@
                     </div>
                 </div>
 
-                <!-- Project 2: Code Comics -->
+                <!-- Project 4: Code Comics -->
                 <div class="project-card spotlight-card card-3d" data-category="fullstack">
                     <div class="project-card-header">
                         <span class="project-badge">Web Application</span>
@@ -130,7 +212,7 @@
                     <div class="project-preview-frame" data-modal="output-comics.svg" data-cursor="ZOOM" title="Click to inspect output">
                         <img src="output-comics.svg" alt="Code Comics Web App Output Preview" class="project-preview-img">
                         <div class="preview-overlay">
-                            <span class="preview-badge">🔍 Output Preview</span>
+                            <span class="preview-badge">🔍 Live Output Preview</span>
                         </div>
                     </div>
 
@@ -155,47 +237,6 @@
                             <span>View Source</span> ↗
                         </a>
                         <button class="project-link secondary inspect-output-btn" data-modal="output-comics.svg" data-cursor="ZOOM">
-                            <span>Inspect O/P</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Project 3: Fuel Analytics Dashboard -->
-                <div class="project-card spotlight-card card-3d" data-category="data">
-                    <div class="project-card-header">
-                        <span class="project-badge">Data Intelligence</span>
-                        <div class="project-icon">📊</div>
-                    </div>
-
-                    <!-- Project Output Visual Preview -->
-                    <div class="project-preview-frame" data-modal="output-dashboard.svg" data-cursor="ZOOM" title="Click to inspect output">
-                        <img src="output-dashboard.svg" alt="Power BI Fuel Analytics Output Preview" class="project-preview-img">
-                        <div class="preview-overlay">
-                            <span class="preview-badge">🔍 Output Preview</span>
-                        </div>
-                    </div>
-
-                    <h3 class="project-title">Fuel Analytics Dashboard</h3>
-                    <p class="project-desc">
-                        A comprehensive business intelligence dashboard designed to monitor corporate fuel consumption trends, cost anomalies, and operational fleet expenditures.
-                    </p>
-                    <ul class="project-bullets">
-                        <li>Developed interactive Power BI dashboards using custom DAX measures and dimensional modeling.</li>
-                        <li>Visualized cost efficiency KPIs, seasonal consumption patterns, and route variances.</li>
-                        <li>Streamlined executive decision-making through dynamic multi-attribute slicers.</li>
-                    </ul>
-                    <div class="project-tags">
-                        <span class="tech-tag">Power BI</span>
-                        <span class="tech-tag">DAX</span>
-                        <span class="tech-tag">Data Modeling</span>
-                        <span class="tech-tag">KPI Metrics</span>
-                        <span class="tech-tag">Analytics</span>
-                    </div>
-                    <div class="project-actions">
-                        <a href="https://github.com/sachin1399" target="_blank" rel="noopener noreferrer" class="project-link primary" data-cursor="GITHUB">
-                            <span>View Source</span> ↗
-                        </a>
-                        <button class="project-link secondary inspect-output-btn" data-modal="output-dashboard.svg" data-cursor="ZOOM">
                             <span>Inspect O/P</span>
                         </button>
                     </div>

@@ -482,9 +482,10 @@ document.addEventListener('DOMContentLoaded', () => {
   ● Power BI Dashboard for Data Analytics — WsCube Tech (Reg: WS/2025/M/11746)`,
 
         projects: `Featured Systems & Code Repositories:
-  [1] Voice-Controlled Virtual Assistant (Python, OpenAI GPT, SpeechRecognition, gTTS)
-  [2] Code Comics Web App (JavaScript, HTML5, CSS3 Grid, Responsive Reader)
-  [3] Fuel Analytics Dashboard (Power BI, DAX, KPI Analytics, Dimensional Modeling)`,
+  [1] Fuel Consumption Analysis Dashboard (Power BI, DAX, Data Modeling, Delhi vs Mumbai)
+  [2] Pizza Sales Analytics & Reporting (MySQL Workbench, Advanced SQL, Canva)
+  [3] Voice-Controlled Virtual Assistant (Python, OpenAI GPT, SpeechRecognition, gTTS)
+  [4] Code Comics Web App (JavaScript, HTML5, CSS3 Grid, Responsive Reader)`,
 
         experience: `Professional Career Track:
   • Full-Stack Development Intern @ Q-Spider NOIDA (Sep 2025 - Dec 2025)
@@ -493,15 +494,15 @@ document.addEventListener('DOMContentLoaded', () => {
     - Algorithm optimization, clean code, modular Python scripts.`,
 
         about: `About Sachin:
-  Computer Science Engineer pursuing B.Tech CSE (2022-2026) at AKTU, Lucknow.
+  Computer Science & Engineering graduate (B.Tech CSE, 2022-2026) from AKTU, Lucknow.
   Passionate about Python Full-Stack architectures, responsive web experiences,
   and autonomous AI agent systems. Driven by efficiency, scalability & clean code.`,
 
         education: `Academic Credentials:
-  Degree: Bachelor of Technology (B.Tech)
+  Degree: Bachelor of Technology (B.Tech) — Completed (2026)
   Major: Computer Science and Engineering (CSE)
   Institution: Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow
-  Period: 2022 - Present`,
+  Period: 2022 - 2026`,
 
         contact: `Direct Communication Coordinates:
   • Email   : sachin022AI0064@rdec.in
